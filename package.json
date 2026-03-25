@@ -1,0 +1,11 @@
+{
+  "name": "myagentcli",
+  "version": "1.0.0",
+  "description": "a command line tool for study nodejs",
+  "license": "ISC",
+  "author": "jeremy",
+  "type": "module",
+  "bin": {
+    "myagentcli": "./bin/cli.js"
+  }
+}
